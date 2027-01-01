@@ -4,11 +4,20 @@
 
 Monitor and manage your local computer and multiple SSH servers in one VS Code window. Each machine has its own file explorer, terminal and live system monitor. You can follow logs on one server, run commands on another and edit files locally without switching windows.
 
-**[Download Multihost Controller 2.3.1 for VS Code (.vsix)](https://raw.githubusercontent.com/hasithawai/VS-Code-plugin/main/Multihost-Controller/multihost-controller-2.3.1.vsix)** · [Installation](#installation) · [Features](#features) · [Dashboard layouts](#dashboard-layouts)
+**[Download Multihost Controller 2.3.2 for VS Code (.vsix)](https://raw.githubusercontent.com/hasithawai/VS-Code-plugin/main/Multihost-Controller/multihost-controller-2.3.2.vsix)** · [Installation](#installation) · [Features](#features) · [Dashboard layouts](#dashboard-layouts)
 
 ![Rows layout with three hosts showing local test results, an API access log and Redis statistics alongside live monitors](screenshots/rows.png)
 
-## What’s new in 2.3.1
+## What’s new in 2.3.2
+
+**Multihost now remembers its sidebar width separately from DualDock and other sidebar tools.** Keep a wide dashboard for monitoring and a wider code editor in DualDock.
+
+- **With the editor visible**, drag the sidebar divider in each view to set its width. Switch between the Activity Bar icons to restore your choices.
+- **With the editor hidden in Multihost**, switch to DualDock and resize the editor. That width stays in place the next time you visit DualDock. Select **Show editor** in Multihost to return to its own sidebar width.
+
+VS Code adjusts widths in steps of about 60 pixels, so the restored position can vary slightly. Automatic resizing works with one editor group. DualDock shares its width with other sidebar tools.
+
+### Switching dashboards
 
 After you select **Hide editor**, switching to DualDock or another sidebar tool closes the temporary dashboard tab and brings your files back. Return to Multihost in the same VS Code window to resume the expanded dashboard with the same layout, divider positions and running shells.
 
@@ -23,18 +32,20 @@ After you select **Hide editor**, switching to DualDock or another sidebar tool 
 
 Use desktop VS Code 1.90 or newer in a trusted workspace on macOS, Windows or Linux.
 
-1. Download the **2.3.1 VSIX** using the link above.
+1. Download the **2.3.2 VSIX** using the link above.
 2. Open **Extensions** in VS Code with **⇧⌘X** on macOS or **Ctrl+Shift+X** on Windows and Linux.
-3. Open the **…** menu at the top of the Extensions view. Choose **Install from VSIX…** and select `multihost-controller-2.3.1.vsix`.
+3. Open the **…** menu at the top of the Extensions view. Choose **Install from VSIX…** and select `multihost-controller-2.3.2.vsix`.
 4. Finish any work in active dashboard shells before reloading. Open the Command Palette and run **Developer: Reload Window**.
 5. Click **Multihost Controller** in the Activity Bar. In **Local**, browse to a folder and click **Start shell**.
 
-The SHA-256 checksum for the 2.3.1 VSIX is `5875f98ef57a6b8a510549535dd71afcb7177fabf9ba63489da878ee3a0b60eb`.
+**Reload tip** — If the dashboard is blank after reloading with the editor hidden, return to the sidebar with the editor visible and run **Developer: Reload Window** again.
+
+The SHA-256 checksum for the 2.3.2 VSIX is `5926ec6574954c1a5883afaeea49d50fcf0b7da4db68580ca11be93b1830f1bc`.
 
 If you use the VS Code command line, you can also install from the directory containing the download.
 
 ```sh
-code --install-extension multihost-controller-2.3.1.vsix
+code --install-extension multihost-controller-2.3.2.vsix
 ```
 
 On Linux desktops, dashboard shells use the terminal module supplied by VS Code. If your build lacks that module, choose **Pop out** to use an integrated terminal.
