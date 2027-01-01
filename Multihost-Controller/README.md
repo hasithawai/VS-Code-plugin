@@ -4,24 +4,37 @@
 
 Monitor and manage your local computer and multiple SSH servers in one VS Code window. Each machine has its own file explorer, terminal and live system monitor. You can follow logs on one server, run commands on another and edit files locally without switching windows.
 
-**[Download Multihost Controller 2.0.0 for VS Code (.vsix)](https://raw.githubusercontent.com/hasithawai/VS-Code-plugin/82e18e6b6e9c1711a44a2ccb9632534047b0bbb4/Multihost-Controller/multihost-controller-2.0.0.vsix)** · [Installation](#installation) · [Features](#features) · [Dashboard layouts](#dashboard-layouts)
+**[Download Multihost Controller 2.3.1 for VS Code (.vsix)](https://raw.githubusercontent.com/hasithawai/VS-Code-plugin/main/Multihost-Controller/multihost-controller-2.3.1.vsix)** · [Installation](#installation) · [Features](#features) · [Dashboard layouts](#dashboard-layouts)
 
 ![Rows layout with three hosts showing local test results, an API access log and Redis statistics alongside live monitors](screenshots/rows.png)
+
+## What’s new in 2.3.1
+
+After you select **Hide editor**, switching to DualDock or another sidebar tool closes the temporary dashboard tab and brings your files back. Return to Multihost in the same VS Code window to resume the expanded dashboard with the same layout, divider positions and running shells.
+
+### Dashboard controls added since 2.0.0
+
+- Drag the divider between the sidebar and editor to resize the dashboard. The last column follows the divider without leaving a gap.
+- Drag horizontal or vertical dividers between machines. Inside each machine, resize the explorer, terminal and monitor independently.
+- Click **Rows**, **Columns** or **Grid** to reset all machine and panel sizes, even if that layout is already selected.
+- Select **Hide editor** to use the active editor group for the dashboard. Files stay open. Select **Show editor** or open a file to return to the sidebar. In a split editor, only the active group is covered.
 
 ## Installation
 
 Use desktop VS Code 1.90 or newer in a trusted workspace on macOS, Windows or Linux.
 
-1. Download the **2.0.0 VSIX** using the link above.
+1. Download the **2.3.1 VSIX** using the link above.
 2. Open **Extensions** in VS Code with **⇧⌘X** on macOS or **Ctrl+Shift+X** on Windows and Linux.
-3. Open the **…** menu at the top of the Extensions view. Choose **Install from VSIX…** and select `multihost-controller-2.0.0.vsix`.
+3. Open the **…** menu at the top of the Extensions view. Choose **Install from VSIX…** and select `multihost-controller-2.3.1.vsix`.
 4. Finish any work in active dashboard shells before reloading. Open the Command Palette and run **Developer: Reload Window**.
 5. Click **Multihost Controller** in the Activity Bar. In **Local**, browse to a folder and click **Start shell**.
+
+The SHA-256 checksum for the 2.3.1 VSIX is `5875f98ef57a6b8a510549535dd71afcb7177fabf9ba63489da878ee3a0b60eb`.
 
 If you use the VS Code command line, you can also install from the directory containing the download.
 
 ```sh
-code --install-extension multihost-controller-2.0.0.vsix
+code --install-extension multihost-controller-2.3.1.vsix
 ```
 
 On Linux desktops, dashboard shells use the terminal module supplied by VS Code. If your build lacks that module, choose **Pop out** to use an integrated terminal.
@@ -46,7 +59,7 @@ Multihost saves neither passphrases nor passwords. Each terminal makes a separat
 - **Cross-host copying** works by drag and drop or **Copy to Another Host…**. Review the destination before confirming. Transfers pass through your computer and skip existing names and symbolic links. Copies do not preserve executable permissions.
 - **Session restore** remembers the layout, folders and expansion states. When you reopen the workspace, Multihost can reconnect hosts and start fresh shells in their previous starting folders. It does not restore running jobs or terminal history.
 
-### Right-click menus in 2.0.0
+### Right-click menus
 
 Right-click a file or folder to create a **New File…** or **New Folder…**, **Copy Name**, **Copy Path**, **Refresh**, or **Open Terminal Here**. New items go inside the selected folder or beside the selected file.
 
