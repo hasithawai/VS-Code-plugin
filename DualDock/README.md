@@ -4,7 +4,7 @@
 
 Edit files on your computer and one SSH server in the same VS Code window. Drag a script and its dependencies to the server, run it in an SSH terminal and preview the results before downloading them.
 
-**[Download DualDock 2.2.2 for VS Code (.vsix)](https://raw.githubusercontent.com/hasithawai/VS-Code-plugin/27a2b54bc427db401e7f5143cbc94991adde732a/DualDock/dualdock-2.2.2.vsix)** · [SHA-256 checksums](SHA256SUMS.txt) · [Installation](#installation) · [Connect an SSH server](#connect-an-ssh-server) · [Features](#features) · [Screenshots](#screenshots)
+**[Download DualDock 2.2.2 for VS Code (.vsix)](https://raw.githubusercontent.com/hasithawai/VS-Code-plugin/0af0b1694c4e650b84500a59d8d2173ec0033071/DualDock/dualdock-2.2.2.vsix)** · [SHA-256 checksums](SHA256SUMS.txt) · [Installation](#installation) · [Connect an SSH server](#connect-an-ssh-server) · [Features](#features) · [Screenshots](#screenshots)
 
 ![DualDock workspace with reports and metrics.csv selected on the remote server, a CSV preview, system monitors and two terminals](screenshots/workspace.png)
 
@@ -14,7 +14,7 @@ Edit files on your computer and one SSH server in the same VS Code window. Drag 
 
 Use desktop VS Code 1.90 or later on macOS, Windows or Linux. Open a trusted folder in a local window. DualDock handles its own SSH connection, so start outside a Remote SSH, WSL or container session.
 
-1. Download the [DualDock 2.2.2 VSIX](https://raw.githubusercontent.com/hasithawai/VS-Code-plugin/27a2b54bc427db401e7f5143cbc94991adde732a/DualDock/dualdock-2.2.2.vsix). This build is unsigned. Install it only if you trust the source.
+1. Download the [DualDock 2.2.2 VSIX](https://raw.githubusercontent.com/hasithawai/VS-Code-plugin/0af0b1694c4e650b84500a59d8d2173ec0033071/DualDock/dualdock-2.2.2.vsix). This build is unsigned. Install it only if you trust the source.
 2. Open **Extensions** with **⇧⌘X** on macOS or **Ctrl+Shift+X** on Windows and Linux.
 3. Open the **…** menu at the top of the Extensions view, choose **Install from VSIX…** and select `dualdock-2.2.2.vsix`.
 4. If VS Code asks you to reload, finish any active terminal work first.

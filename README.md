@@ -6,7 +6,7 @@ Browse files, run commands and monitor local and remote machines in one VS Code 
 
 | Extension | Best for | Download |
 | --- | --- | --- |
-| [DualDock](#dualdock) | Editing and transferring files between your computer and one SSH server | [DualDock 2.2.2 (.vsix)](https://raw.githubusercontent.com/hasithawai/VS-Code-plugin/27a2b54bc427db401e7f5143cbc94991adde732a/DualDock/dualdock-2.2.2.vsix) |
+| [DualDock](#dualdock) | Editing and transferring files between your computer and one SSH server | [DualDock 2.2.2 (.vsix)](https://raw.githubusercontent.com/hasithawai/VS-Code-plugin/0af0b1694c4e650b84500a59d8d2173ec0033071/DualDock/dualdock-2.2.2.vsix) |
 | [Multihost Controller](#multihost-controller) | Working across several SSH servers at once | [Multihost Controller 2.0.0 (.vsix)](https://raw.githubusercontent.com/hasithawai/VS-Code-plugin/82e18e6b6e9c1711a44a2ccb9632534047b0bbb4/Multihost-Controller/multihost-controller-2.0.0.vsix) |
 
 [Installation](#installation) · [DualDock guide](DualDock/README.md) · [Multihost Controller guide](Multihost-Controller/README.md)
